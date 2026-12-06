@@ -17,7 +17,7 @@
 ## 2. Setup & Installation
 1. Clone github repository 
 ```
-git clone https://github.com/GordLaw/Real-Time-3D-Eye-Tracking-For-Gaze-Estimation
+git clone https://github.com/GordLaw/Real-Time-3D-Eye-Tracking-For-Gaze-Estimation.git
 ```
 2. Create virtual environment in working directory
 ```
