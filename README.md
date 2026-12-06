@@ -35,3 +35,13 @@ pip install -r requirements.txt
     ```
     * Start calibration by pressing c
     Note: this should bring up the calibration window where you have to stare at the targets until completion, make sure your head is still during this process and after for best results
+
+## References
+* https://github.com/JEOresearch/EyeTracker/tree/main/Webcam3DTracker 
+* https://developers.google.com/edge/mediapipe/solutions/vision/face_landmarker
+* https://en.wikipedia.org/wiki/Foveated_rendering 
+* https://www.tobii.com/blog/what-is-foveated-rendering 
+* https://support.varjo.com/hc/en-us/what-is-foveated-rendering 
+* https://developers.meta.com/vr/documentation/unity/os-fixed-foveated-rendering/ 
+* https://blog.vive.com/us/vr-eye-tracking-what-is-it-which-vr-headsets-have-it/ 
+* https://www.mdpi.com/2411-5150/5/3/41 
