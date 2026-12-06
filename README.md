@@ -17,7 +17,7 @@
 ## 2. Setup & Installation
 1. Clone github repository 
 ```
-git clone https://github.com/GordLaw/Machine-Learning-4052U-Final.git
+git clone https://github.com/GordLaw/Real-Time-3D-Eye-Tracking-For-Gaze-Estimation
 ```
 2. Create virtual environment in working directory
 ```
